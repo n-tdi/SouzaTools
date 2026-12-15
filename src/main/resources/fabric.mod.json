@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "souzatools",
+	"version": "${version}",
+	"name": "SouzaTools",
+	"description": "A minimal coordinate and compass HUD with contextual mining tips and a draggable, saved position.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/souzatools/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"world.ntdi.souzatools.SouzaTools"
+		],
+		"client": [
+			"world.ntdi.souzatools.client.SouzaToolsClient"
+		]
+	},
+	"mixins": [
+		"souzatools.mixins.json",
+		{
+			"config": "souzatools.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
