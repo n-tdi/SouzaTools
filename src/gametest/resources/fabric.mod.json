@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "souzatools-tests",
+  "version": "1.0.0",
+  "name": "SouzaTools rendering tests",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": ["world.ntdi.souzatools.client.OreRenderingTest"]
+  }
+}
