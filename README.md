@@ -10,7 +10,7 @@ The top-left overlay shows `X: 123  Y: 15  Z: -456 (NW)` on a translucent black 
 - Positions save on mouse release and editor close to `config/souzatools-hud.properties`. They are clamped to the current screen size so GUI-scale and window changes cannot leave the HUD offscreen. The editor shows a sample tip when none applies.
 - Visible ancient debris, diamond ore, and emerald ore (including deepslate variants) get an animated rainbow outline within 12 blocks. Visibility checks and normal depth testing prevent outlines through walls. Buried ore is excluded; outlines hide with F1/F3.
 
-Install Fabric Loader 0.20.1 or newer and Fabric API for Minecraft 26.2, then put `souzatools-1.1.jar` in your client `mods` folder. No server installation is needed.
+Install Fabric Loader 0.19.3 or newer and Fabric API for Minecraft 26.2, then put `souzatools-1.1.1.jar` in your client `mods` folder. No server installation is needed.
 
 Build with Java 25 or newer using `./gradlew build`; the mod jar is in `build/libs` (use the jar without `-sources`). Use `./gradlew runClient` for a development client.
 
