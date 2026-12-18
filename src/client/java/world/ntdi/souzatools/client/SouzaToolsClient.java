@@ -13,6 +13,7 @@ public class SouzaToolsClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 		OreHighlights.register();
+		AfkSleep.register();
 		CoordinateHud hud = new CoordinateHud(HudPosition.load());
 		HudElementRegistry.attachElementBefore(VanillaHudElements.CHAT,
 				SouzaTools.id("coordinates"), (graphics, delta) -> hud.render(graphics, false));

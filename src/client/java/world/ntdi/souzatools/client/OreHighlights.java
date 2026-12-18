@@ -37,7 +37,7 @@ import java.util.List;
 
 /** Face perimeters, not the glowing entity outline pass: terrain depth is always respected. */
 final class OreHighlights {
-    private static final int RADIUS = 12;
+    private static final int RADIUS = 48;
     private static final int MAX_ORES = 128;
     private static final int REFRESH_TICKS = 10;
     private static final double SURFACE_OFFSET = 0.0001;
